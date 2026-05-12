@@ -1,0 +1,108 @@
+{
+  "locale_labels": {
+    "bg_BG": "български",
+
+    "cs_CZ": "Čeština",
+
+    "de": "Deutsch",
+    "de_AT": "Deutsch",
+    "de_DE": "Deutsch",
+
+    "en": "English",
+    "en_AT": "English",
+    "en_BD": "English",
+    "en_BG": "English",
+    "en_BN": "English",
+    "en_CA": "English",
+    "en_CZ": "English",
+    "en_DE": "English",
+    "en_HK": "English",
+    "en_HU": "English",
+    "en_MY": "English",
+    "en_PH": "English",
+    "en_PK": "English",
+    "en_SE": "English",
+    "en_SG": "English",
+    "en_TH": "English",
+    "en_TW": "English",
+    "en_RO": "English",
+    "en_GE": "English",
+    "en_FI": "English",
+    "en_LA": "English",
+    "en_KH": "English",
+    "en_MM": "English",
+    "en_NO": "English",
+    "en_JP": "English",
+    "en_SK": "English",
+    "en_TR": "English",
+    "en_DK": "English",
+
+    "fi_FI": "Suomi",
+
+    "fr": "Français",
+    "fr_CA": "Français",
+    "fr_FR": "Français",
+
+    "hu_HU": "Magyar",
+
+    "ja_TH": "日本語",
+
+    "ms_MY": "Bahasa Melayu",
+
+    "nb_NO": "Norsk",
+
+    "ro_RO": "Românește",
+
+    "sv_SE": "Svenska",
+    "sv_FI": "Svenska",
+
+    "th_TH": "ภาษาไทย",
+
+    "zh_TW": "繁體中文",
+    "zh_HK": "繁體中文",
+
+    "zh_MY": "简体中文",
+    "zh_SG": "简体中文",
+    "zh_CN": "简体中文",
+
+    "lo_LA": "ລາວ",
+    "zh_LA": "简体中文",
+
+    "km_KH": "ខ្មែរ",
+    "zh_KH": "简体中文",
+
+    "my_MM": "မြန်မာဘာသာ",
+    "bn_BD": "বাংলা",
+
+    "ja_JP": "日本語",
+
+    "ur_PK": "Urdu",
+
+    "sk_SK": "Slovenčina",
+
+    "tr_TR": "Türkçe",
+    "da_DK": "Dansk"
+  },
+  "country_locales": {
+    "NO": ["en_NO", "nb_NO"],
+    "CZ": ["cs_CZ", "en_CZ"],
+    "OP": ["en_SE", "sv_SE"],
+    "PO": ["en_FI", "fi_FI", "sv_FI"],
+    "DL": ["de_DE", "en_DE"],
+    "HU": ["hu_HU", "en_HU"],
+    "MJ": ["de_AT", "en_AT"],
+    "TR": ["tr_TR", "en_TR"],
+    
+    "PH": ["zh_CN", "ms_MY", "my_MM", "km_KH", "lo_LA", "en_PH"],
+    "MM": ["zh_CN", "ms_MY", "km_KH", "lo_LA", "my_MM", "en_MM"],
+    "KH": ["zh_CN", "ms_MY", "lo_LA", "my_MM", "km_KH", "en_KH"],
+    "LA": ["zh_CN", "ms_MY", "km_KH", "my_MM", "lo_LA", "en_LA"],
+    "BD": ["zh_CN", "ms_MY", "my_MM", "km_KH", "lo_LA", "bn_BD", "en_BD"],
+    "PK": ["zh_CN", "ms_MY", "my_MM", "km_KH", "lo_LA", "ur_PK", "en_PK"],
+    "TW": ["zh_TW", "ms_MY", "my_MM", "km_KH", "lo_LA", "en_TW"],
+    "HK": ["zh_HK", "ms_MY", "my_MM", "km_KH", "lo_LA", "en_HK"],
+    "SG": ["zh_SG", "ms_MY", "my_MM", "km_KH", "lo_LA", "en_SG"],
+    "MY": ["zh_SG", "ms_MY", "my_MM", "km_KH", "lo_LA", "en_MY"]
+    
+  }
+}

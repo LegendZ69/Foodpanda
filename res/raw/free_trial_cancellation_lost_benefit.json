@@ -1,0 +1,93 @@
+{
+  "data": {
+    "freeTrialCancellationLayoutSchema": {
+      "data": {
+        "__typename": "LostBenefitLayoutData",
+        "pageId": ""
+      },
+      "layout": {
+        "__typename": "FreeTrialCancellationLayout",
+        "components": [
+          {
+            "__typename": "SubscriptionHeadlineComponent",
+            "id": "free-trial-cancellation-headline",
+            "media": {
+              "__typename": "SubscriptionAnimatedImage",
+              "imageId": "LOST_BENEFIT"
+            },
+            "highlight": {
+              "__typename": "TranslationsKey",
+              "translationKey": "NEXTGEN_SUBS_YOUR_FREE_TRIAL_ENDS"
+            },
+            "subtitle": {
+              "__typename": "TranslationsKey",
+              "translationKey": "NEXTGEN_SUBS_LOSE_BENEFITS"
+            }
+          },
+          {
+            "__typename": "SubscriptionListComponent",
+            "id": "free-trial-cancellation-list",
+            "items": [
+              {
+                "__typename": "SubscriptionListItemComponent",
+                "id": "free-trial-cancellation-list-item",
+                "image": {
+                  "__typename": "Image",
+                  "url": "https://images.dhmedia.io/image/foodpanda/unsub%20-%20free%20trial/APAC/No%20free%20delivery@4x.png"
+                },
+                "title": {
+                  "__typename": "TranslationsKey",
+                  "translationKey": "NEXTGEN_SUBS_NO_FREE_DELIVERY"
+                }
+              },
+              {
+                "__typename": "SubscriptionListItemComponent",
+                "id": "free-trial-cancellation-list-item",
+                "image": {
+                  "__typename": "Image",
+                  "url": "https://images.dhmedia.io/image/foodpanda/unsub%20-%20free%20trial/APAC/No%20exclusive%20deal@4x.png"
+                },
+                "title": {
+                  "__typename": "TranslationsKey",
+                  "translationKey": "NEXTGEN_SUBS_NO_EXCLUSIVE_DEALS"
+                }
+              },
+              {
+                "__typename": "SubscriptionListItemComponent",
+                "id": "free-trial-cancellation-list-item",
+                "image": {
+                  "__typename": "Image",
+                  "url": "https://images.dhmedia.io/image/foodpanda/unsub%20-%20free%20trial/APAC/No%20pick%20up@4x.png"
+                },
+                "title": {
+                  "__typename": "TranslationsKey",
+                  "translationKey": "NEXTGEN_SUBS_NO_PICKUP_DISCOUNTS"
+                }
+              }
+            ]
+          }
+        ],
+        "footer": [
+          {
+            "__typename": "SubscriptionButtonComponent",
+            "id": "",
+            "content": {
+              "__typename": "TranslationsKey",
+              "translationKey": "NEXTGEN_SUBS_KEEP_MY_FREE_TRIAL"
+            },
+            "variation": "PRIMARY"
+          },
+          {
+            "__typename": "SubscriptionButtonComponent",
+            "id": "",
+            "content": {
+              "__typename": "TranslationsKey",
+              "translationKey": "NEXTGEN_ACNT_SUBSCRIPTION_CANCEL_CONFIRM"
+            },
+            "variation": "SECONDARY"
+          }
+        ]
+      }
+    }
+  }
+}

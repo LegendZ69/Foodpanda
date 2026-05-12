@@ -1,0 +1,63 @@
+{
+  "options" : [
+    {
+      "label" : "NEXTGEN_TW_EINVOICE_PERSONAL",
+      "carriers" : [
+        {
+          "key" : "member_carrier",
+          "label" : "NEXTGEN_TW_EINVOICE_PERSONAL_MEMBER",
+          "subLabel" : "NEXTGEN_TW_EINVOICE_PERSONAL_MEMBER_DESCRIPTION"
+        },
+        {
+          "key" : "mobile_barcode",
+          "label" : "NEXTGEN_TW_EINVOICE_PERSONAL_MOBILE_BARCODE",
+          "input" : {
+            "label" : "NEXTGEN_TW_EINVOICE_FIELD_TITLE",
+            "hint" : "NEXTGEN_TW_EINVOICE_PERSONAL_MOBILE_PLACEHOLDER_TEXT",
+            "error" : "NEXTGEN_TW_EINVOICE_PERSONAL_MOBILE_INVALID_ERROR",
+            "regex" : "^/[A-Z0-9.+-]{7}"
+          }
+        },
+        {
+          "key" : "npc_barcode",
+          "label" : "NEXTGEN_TW_EINVOICE_PERSONAL_NPC_BARCODE",
+          "subLabel" : "NEXTGEN_TW_EINVOICE_PERSONAL_NPC_BARCODE_DESCRIPTION",
+          "input" : {
+            "label" : "NEXTGEN_TW_EINVOICE_FIELD_TITLE",
+            "hint" : "NEXTGEN_TW_EINVOICE_PERSONAL_NPC_PLACEHOLDER_TEXT",
+            "error" : "NEXTGEN_TW_EINVOICE_PERSONAL_NPC_INVALID_ERROR",
+            "regex" : "^[A-Z]{2}\\d{14}$"
+          }
+        }
+      ]
+    },
+    {
+      "label" : "NEXTGEN_TW_EINVOICE_DONATION",
+      "carriers" : [
+        {
+          "key" : "donation",
+          "input" : {
+            "label" : "NEXTGEN_TW_EINVOICE_FIELD_TITLE",
+            "hint" : "NEXTGEN_TW_EINVOICE_DONATION_PLACEHOLDER_TEXT",
+            "error" : "NEXTGEN_TW_EINVOICE_DONATION_INVALID_ERROR",
+            "regex" : "^\\d{3,7}$"
+          }
+        }
+      ]
+    },
+    {
+      "label" : "NEXTGEN_TW_EINVOICE_BUSINESS",
+      "carriers" : [
+        {
+          "key" : "business",
+          "input" : {
+            "label" : "NEXTGEN_TW_EINVOICE_FIELD_TITLE",
+            "hint" : "NEXTGEN_TW_EINVOICE_BUSINESS_PLACEHOLDER_TEXT",
+            "error" : "NEXTGEN_TW_EINVOICE_BUSINESS_INVALID_ERROR",
+            "regex" : "^\\d{8}$"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "data" : {
+    "freeTrialCancellationLayoutSchema" : {
+      "data" : {
+        "__typename" : "DurationReminderLayoutData",
+        "pageId" : ""
+      },
+      "layout" : {
+        "__typename" : "FreeTrialCancellationLayout",
+        "components" : [
+          {
+            "__typename" : "SubscriptionHeadlineComponent",
+            "id" : "free-trial-cancellation-headline",
+            "media" : {
+              "__typename" : "SubscriptionAnimatedImage",
+              "imageId" : "HOURGLASS"
+            },
+            "title" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_SUBS_STILL_TIME_TO_SAVE_MORE"
+            },
+            "subtitle" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_SUBS_NO_CHARGE_TILL_DATE",
+              "placeholders" : [
+                {
+                  "__typename" : "TranslationPlaceholder",
+                  "token" : "$value$",
+                  "value" : "Sep 30, 2025"
+                }
+              ]
+            },
+            "highlight" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_SUBS_TIME_UNSUB_HEADER_DURATION",
+              "placeholders" : [
+                {
+                  "__typename" : "TranslationPlaceholder",
+                  "token" : "$value$",
+                  "value" : "18"
+                }
+              ]
+            }
+          },
+          {
+            "__typename" : "SubscriptionListComponent",
+            "id" : "free-trial-cancellation-list",
+            "items" : [
+              {
+                "__typename" : "SubscriptionListItemComponent",
+                "id" : "free-trial-cancellation-list-item",
+                "image" : {
+                  "__typename" : "SubscriptionIcon",
+                  "iconId" : "NOTIFICATION_ACTIVE"
+                },
+                "subtitle" : {
+                  "__typename" : "TranslationsKey",
+                  "translationKey" : "NEXTGEN_SUBS_WE_LL_REMIND_YOU_FREE_TRIAL",
+                  "placeholders" : [
+                    {
+                      "__typename" : "TranslationPlaceholder",
+                      "token" : "$value$",
+                      "value" : "3"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "footer" : [
+          {
+            "__typename" : "SubscriptionButtonComponent",
+            "id" : "",
+            "content" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_SUBS_KEEP_MY_FREE_TRIAL"
+            },
+            "variation" : "PRIMARY"
+          },
+          {
+            "__typename" : "SubscriptionButtonComponent",
+            "id" : "",
+            "content" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_ACNT_SUBSCRIPTION_CANCEL_CONFIRM"
+            },
+            "variation" : "SECONDARY"
+          }
+        ]
+      }
+    }
+  }
+}

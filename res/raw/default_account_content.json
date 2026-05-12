@@ -1,0 +1,1103 @@
+{
+  "components": [
+    {
+      "id": "sign_up",
+      "position": 0,
+      "template_id": "item-account-signup",
+      "template_hash": "6085754abffdd40c74a29f3384cf0013485175370d188c3d8c59d201c067fcaf",
+      "layout_type": "grid",
+      "properties": {
+        "accessibility_label": "@NEXTGEN_ACNT_SIGN_UP_OR_LOG_IN",
+        "padding_bottom": "0",
+        "padding_leading": "0",
+        "padding_top": "0",
+        "padding_trailing": "0",
+        "cta": "@NEXTGEN_ACNT_SIGN_UP_OR_LOG_IN",
+        "is_cta_visible": true,
+        "title": "@ACCOUNT_LOGGED_OUT_WELCOME",
+        "destination": "account://signup"
+      },
+      "metadata": null,
+      "tracking": {
+        "click_event_name": "log_in"
+      },
+      "items": [],
+      "visibilityConditions": [
+        {
+          "not": "login"
+        }
+      ]
+    },{
+      "id": "user_profile",
+      "position": 1,
+      "template_id": "component-account-profile-vertical-grid",
+      "template_hash": "f5e50cb3d31ddf40f58667b32314eea67d05c745276c2135b23a2791e7b59b0c",
+      "layout_type": "grid",
+      "properties": {
+        "accessibility_label": "@NEXTGEN_ACNT_MY_PROFILE",
+        "background_color_1": "#F7F7F7",
+        "item_spacing": "16",
+        "profile_name": "Maria",
+        "view_profile_text": "@NEXTGEN_ACNT_MY_PROFILE",
+        "view_profile_destination" : "account://view_profile"
+      },
+      "metadata": null,
+      "items": [
+        {
+          "id": "orders",
+          "template_id": "item-account-profile-entry-point",
+          "template_hash": "e452d0f16f58cee8daf9900eb98ef0abc9ca62fab715f7f6cda02d88bdbbc60f",
+          "position": 1,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_ACCOUNT_MY_ORDERS",
+            "height": 90,
+            "image": "@ic_orders",
+            "label": "@NEXTGEN_ACCOUNT_MY_ORDERS",
+            "width": 0.5,
+            "destination": "s=h"
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "orders"
+          }
+        },
+        {
+          "id": "favourites",
+          "template_id": "item-account-profile-entry-point",
+          "template_hash": "e452d0f16f58cee8daf9900eb98ef0abc9ca62fab715f7f6cda02d88bdbbc60f",
+          "position": 2,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_ACNT_FAVOURITES",
+            "height": 90,
+            "image": "@ic_heart",
+            "label": "@NEXTGEN_ACNT_FAVOURITES",
+            "width": 0.5,
+            "destination": "account://favourites"
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "favourites"
+          }
+        },
+        {
+          "id": "payments",
+          "template_id": "item-account-profile-entry-point",
+          "template_hash": "e452d0f16f58cee8daf9900eb98ef0abc9ca62fab715f7f6cda02d88bdbbc60f",
+          "position": 3,
+          "properties": {
+            "accessibility_label": "@ACCOUNT_SECTION_PAYMENTS_DEFAULT",
+            "height": 90,
+            "image": "@ic_credit_card",
+            "label": "@ACCOUNT_SECTION_PAYMENTS_DEFAULT",
+            "width": 0.5,
+            "destination": "account://payments"
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "payment_methods"
+          }
+        },
+        {
+          "id": "addresses",
+          "template_id": "item-account-profile-entry-point",
+          "template_hash": "e452d0f16f58cee8daf9900eb98ef0abc9ca62fab715f7f6cda02d88bdbbc60f",
+          "position": 4,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_ACNT_MY_ADDRESSES",
+            "height": 90,
+            "image": "@ic_location_generic",
+            "label": "@NEXTGEN_ACNT_MY_ADDRESSES",
+            "width": 0.5,
+            "destination": "account://addresses"
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "addresses"
+          }
+        },
+        {
+          "id": "wallet",
+          "template_id": "item-account-profile-wallet",
+          "template_hash": "f53588926ebaebf87f0b005bb52040fcc303abab3ad0dd2aa152f3a460df49fa",
+          "position": 5,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_WALLET_HEADER",
+            "height": 56,
+            "icon_arrow": "@ic_arrow_forward_sm",
+            "label": "@NEXTGEN_WALLET_HEADER",
+            "image": "@ic_pro",
+            "width": 1,
+            "destination": "s=wal"
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "pandapay"
+          }
+        }
+      ],
+      "tracking": {
+        "click_event_name": "profile"
+      },
+      "visibilityConditions": [
+        {
+          "and": [
+            "login",
+            {
+              "not": "corporateMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "profiles",
+      "position": 3,
+      "template_id": "component-account-content-vertical-grid",
+      "template_hash": "b42ddb95fec6fdb694b0873007484d43c5145fff79666ed2523470c0369b748d",
+      "layout_type": "grid",
+      "properties": {
+        "accessibility_label": "@ACCOUNT_SECTION_PROFILES_TITLE",
+        "padding_leading": "16",
+        "padding_trailing": "16",
+        "title": "@ACCOUNT_SECTION_PROFILES_TITLE"
+      },
+      "metadata": null,
+      "visibilityConditions": [
+        {
+          "and": [
+            "login",
+            "corporateSwitchAvailable"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "profile_switch",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 1,
+          "properties": {
+            "destination": "account://switch_profile",
+            "height": 64,
+            "icon": "@ic_transactions",
+            "is_not_last_item": false,
+            "text": "@ACCOUNT_SECTION_PROFILES_SWITCH_TO_BUSINESS",
+            "accessibility_label": "@ACCOUNT_SECTION_PROFILES_SWITCH_TO_BUSINESS",
+            "width": 1
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "switch_profile"
+          },
+          "visibilityConditions": [
+            {
+              "and": [
+                "login",
+                "corporateEnabled",
+                "corporateMode"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perks_for_you",
+      "position": 3,
+      "template_id": "component-account-content-vertical-grid",
+      "template_hash": "b42ddb95fec6fdb694b0873007484d43c5145fff79666ed2523470c0369b748d",
+      "layout_type": "grid",
+      "properties": {
+        "accessibility_label": "ACCOUNT_SECTION_BENEFITS_TITLE",
+        "padding_bottom": "0",
+        "padding_leading": "16",
+        "padding_top": "0",
+        "padding_trailing": "16",
+        "title": "@ACCOUNT_SECTION_BENEFITS_TITLE"
+      },
+      "metadata": null,
+      "variation_hash": "b9b3e1051368afa640839ff01490c5c0384d8549a5db76a7842869ed87612469",
+      "items": [
+        {
+          "id": "company_benefits",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 2,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_CORP_BUSINESSBENEFITS",
+            "destination": "account://business_benefits",
+            "height": 64,
+            "icon": "@ic_building",
+            "is_not_last_item": true,
+            "text": "@NEXTGEN_CORP_BUSINESSBENEFITS",
+            "width": 1
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "corporate_benefits"
+          },
+          "visibilityConditions": [
+            {
+              "and": [
+                "login",
+                "companyBenefitsEnabled"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "subscription",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 3,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_ACCOUNT_SUBSCRIPTION_GET",
+            "destination": "s=sub&route_origin=side_navigation",
+            "height": 64,
+            "icon": "@ic_pro",
+            "is_not_last_item": true,
+            "text": "@NEXTGEN_ACCOUNT_SUBSCRIPTION_GET",
+            "width": 1
+          },
+          "metadata": null,
+          "visibilityConditions": [
+            {
+              "and": [
+                "login",
+                "subscribed"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yuu_reward",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 6,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_REWARDS_MENU_YUU",
+            "destination": "s=ptrloy&sc=yuu",
+            "height": 64,
+            "icon": "@ic_yuu",
+            "is_not_last_item": true,
+            "text": "@NEXTGEN_REWARDS_MENU_YUU",
+            "width": 1
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "yuu_reward"
+          },
+          "visibilityConditions": [
+            {
+              "and": [
+                "login",
+                "showYuuEntryPoint"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vouchers",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 7,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_ACCOUNT_MY_VOUCHERS",
+            "destination": "s=o",
+            "height": 64,
+            "icon": "@ic_voucher",
+            "is_not_last_item": true,
+            "text": "@NEXTGEN_ACCOUNT_MY_VOUCHERS",
+            "width": 1
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "vouchers"
+          },
+          "visibilityConditions": [
+            "login"
+          ]
+        },
+        {
+          "id": "panda_rewards",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 4,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_MY_CHALLENGE",
+            "destination": "s=gam&sc=c",
+            "height": 64,
+            "icon": "@ic_trophy",
+            "is_not_last_item": true,
+            "text": "@NEXTGEN_MY_CHALLENGE",
+            "width": 1
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "challenges"
+          },
+          "visibilityConditions": [
+            {
+              "and": [
+                "login",
+                "loyaltyEnabled",
+                {
+                  "not": "corporateMode"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "joe_bonus_club",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 5,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_JO_SIDE_MENU",
+            "destination": "s=joebonusclub",
+            "height": 64,
+            "icon": "@ic_logo_cachback_chatbubble",
+            "is_not_last_item": true,
+            "text": "@NEXTGEN_JO_SIDE_MENU",
+            "width": 1
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "joe_bonus_club"
+          },
+          "visibilityConditions": [
+            {
+              "and": [
+                "login",
+                "showJoeBonusClub"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "invite_friends",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 8,
+          "properties": {
+            "accessibility_label": "@ACCOUNT_LOGGED_OUT_REFER_A_FRIEND",
+            "destination": "s=r",
+            "height": 64,
+            "icon": "@ic_gift",
+            "is_not_last_item": false,
+            "text": "@ACCOUNT_LOGGED_OUT_REFER_A_FRIEND",
+            "width": 1
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "invite"
+          },
+          "visibilityConditions": [
+            {
+              "and": [
+                "referralEnabled",
+                {
+                  "not": "corporateMode"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "position": 4,
+      "template_id": "component-account-content-vertical-grid",
+      "template_hash": "b42ddb95fec6fdb694b0873007484d43c5145fff79666ed2523470c0369b748d",
+      "layout_type": "grid",
+      "properties": {
+        "accessibility_label": "@ACCOUNT_SECTION_GENERAL_TITLE",
+        "padding_bottom": "0",
+        "padding_leading": "16",
+        "padding_top": "0",
+        "padding_trailing": "16",
+        "title": "@ACCOUNT_SECTION_GENERAL_TITLE"
+      },
+      "metadata": null,
+      "variation_hash": "b9b3e1051368afa640839ff01490c5c0384d8549a5db76a7842869ed87612469",
+      "items": [
+        {
+          "id": "help_center",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 1,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_HELP_CENTER",
+            "destination": "account://helpcenter",
+            "height": 64,
+            "width": 1,
+            "icon": "@ic_help",
+            "is_not_last_item": true,
+            "text": "@NEXTGEN_HELP_CENTER"
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "help_center"
+          }
+        },
+        {
+          "id": "corporate_lead_gen",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 1,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_CORP_HEADER",
+            "destination": "s=leadgeneration",
+            "height": 64,
+            "icon": "@ic_building",
+            "is_not_last_item": true,
+            "text": "@NEXTGEN_CORP_HEADER",
+            "width": 1
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "corporate"
+          },
+          "visibilityConditions": [
+            "corporateLeadGenEnabled"
+          ]
+        },
+        {
+          "id": "terms_policy",
+          "template_id": "item-account-content",
+          "template_hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+          "position": 1,
+          "properties": {
+            "accessibility_label": "@NEXTGEN_ACCOUNT_TERMS_AND_POLICIES",
+            "destination": "account://terms_policy",
+            "height": 64,
+            "icon": "@ic_report",
+            "is_not_last_item": false,
+            "text": "@NEXTGEN_ACCOUNT_TERMS_AND_POLICIES",
+            "width": 1
+          },
+          "metadata": null,
+          "tracking": {
+            "click_event_name": "more"
+          }
+        }
+      ]
+    },
+    {
+      "id": "logout",
+      "position": 13,
+      "template_id": "component-account-content-vertical-grid",
+      "template_hash": "b42ddb95fec6fdb694b0873007484d43c5145fff79666ed2523470c0369b748d",
+      "layout_type": "grid",
+      "properties": {
+        "padding_bottom": "0",
+        "padding_leading": "0",
+        "padding_top": "0",
+        "padding_trailing": "16"
+      },
+      "metadata": null,
+      "items": [{
+        "id": "logout",
+        "template_id": "item-account-logout",
+        "template_hash": "81d680cef856bb4fc80d5470674fcbacc95d3a69dfb503ffa32060d6b55ffe91",
+        "position": 1,
+        "properties": {
+          "accessibility_label": "@NEXTGEN_ACNT_LOG_OUT",
+          "cta":"@NEXTGEN_ACNT_LOG_OUT",
+          "height": 48,
+          "width": 1,
+          "destination": "account://logout"
+        },
+        "metadata": null,
+        "tracking": {
+          "click_event_name": "log_out"
+        }
+      }],
+      "visibilityConditions": ["login"]
+    },
+    {
+      "id": "app_version",
+      "position": 13,
+      "template_id": "component-account-content-vertical-grid",
+      "template_hash": "b42ddb95fec6fdb694b0873007484d43c5145fff79666ed2523470c0369b748d",
+      "layout_type": "grid",
+      "properties": {
+        "padding_bottom": "0",
+        "padding_leading": "0",
+        "padding_top": "0",
+        "padding_trailing": "0"
+      },
+      "metadata": null,
+      "items": [{
+        "id": "app_version_item",
+        "template_id": "item-account-version-number",
+        "template_hash": "b09cbe33aafbed52873375218c605f96d25cc5bd499fd940698daaa98f66948d",
+        "position": 1,
+        "properties": {
+          "height": 48,
+          "title": "Version 23.18.0",
+          "width": 1
+        },
+        "metadata": null
+      }]
+    }
+  ],
+  "templates": [
+    {
+      "accessibility_tag": "$id",
+      "background_colors": [
+        "$background_color"
+      ],
+      "children": [
+        {
+          "height": "wrap_content",
+          "horizontal_alignment": "leading",
+          "line_break_mode": "truncating_tail",
+          "margin_bottom": "8.0",
+          "margin_top": "8.0",
+          "max_lines": "1",
+          "text": "$title",
+          "text_color": "@neutral_primary",
+          "text_style": "@font_title_sm",
+          "type": "text",
+          "vertical_alignment": "center",
+          "width": "match_parent",
+          "accessibility_label": "$title"
+        },
+        {
+          "background_colors": [
+            "$background_color"
+          ],
+          "cells": "$cells",
+          "clip_to_bounds": "false",
+          "height": "wrap_content",
+          "type": "vertical_grid",
+          "width": "match_parent"
+        }
+      ],
+      "clip_to_bounds": "false",
+      "hash": "b42ddb95fec6fdb694b0873007484d43c5145fff79666ed2523470c0369b748d",
+      "height": "wrap_content",
+      "id": "component-account-content-vertical-grid",
+      "padding_bottom": "$padding_bottom",
+      "padding_leading": "$padding_leading",
+      "padding_top": "$padding_top",
+      "padding_trailing": "$padding_trailing",
+      "type": "column",
+      "version": "1.1",
+      "width": "match_parent"
+    },
+    {
+      "accessibility_label": "$accessibility_label",
+      "accessibility_tag": "$id",
+      "background_colors": [
+        "#ffffffff"
+      ],
+      "children": [
+        {
+          "background_radius": "@corner_radius_xs",
+          "background_radius_bottom_left": "@corner_radius_xs",
+          "background_radius_bottom_right": "@corner_radius_xs",
+          "background_radius_top_left": "@corner_radius_xs",
+          "background_radius_top_right": "@corner_radius_xs",
+          "border_color": "@interaction_primary",
+          "border_width": "1.0",
+          "children": [
+            {
+              "height": "match_parent",
+              "horizontal_alignment": "center",
+              "is_visible": "$is_cta_visible",
+              "line_break_mode": "truncating_tail",
+              "max_lines": "1",
+              "text": "$cta",
+              "text_alignment": "trailing_center",
+              "text_color": "@interaction_primary",
+              "text_style": "@font_highlight",
+              "type": "text",
+              "vertical_alignment": "center",
+              "width": "wrap_content"
+            }
+          ],
+          "height": "40.0",
+          "horizontal_alignment": "center",
+          "is_visible": "true",
+          "on_click": "$destination",
+          "padding_bottom": "@spacing_xs",
+          "padding_leading": "@spacing_xs",
+          "padding_top": "@spacing_xs",
+          "padding_trailing": "@spacing_xs",
+          "type": "column",
+          "vertical_alignment": "center",
+          "width": "match_parent"
+        }
+      ],
+      "hash": "8006ce63d1a07801cc6d634388d5a11470c89c4824ba13ea452bf5e8f44dde98",
+      "height": "wrap_content",
+      "id": "component-account-logout",
+      "padding_leading": "@spacing_sm",
+      "padding_trailing": "@spacing_sm",
+      "type": "column",
+      "version": "1.1",
+      "width": "match_parent"
+    },
+    {
+      "accessibility_tag": "$id",
+      "background_colors": [
+        "$background_color_1",
+        "$background_color_2"
+      ],
+      "background_gradient_orientation": "top_left_bottom_right",
+      "children": [
+        {
+          "children": [
+            {
+              "compression_resistance_priority": "250",
+              "height": "wrap_content",
+              "line_break_mode": "truncating_tail",
+              "max_lines": "1",
+              "text": "$profile_name",
+              "text_color": "@neutral_primary",
+              "text_style": "@font_title_lg",
+              "type": "text",
+              "width": "wrap_content"
+            },
+            {
+              "content_mode": "aspect_fit",
+              "height": "24.0",
+              "image": "$image_pro_badge",
+              "margin_leading": "@spacing_xs",
+              "type": "image",
+              "vertical_alignment": "center",
+              "width": "24.0"
+            }
+          ],
+          "height": "wrap_content",
+          "type": "row",
+          "width": "match_parent"
+        },
+        {
+          "height": "wrap_content",
+          "margin_top": "@spacing_xxxs",
+          "text": "$business_profile_text",
+          "text_color": "@neutral_secondary",
+          "text_style": "@font_highlight",
+          "type": "text",
+          "width": "wrap_content",
+          "accessibility_label": "$business_profile_text"
+        },
+        {
+          "height": "wrap_content",
+          "margin_top": "@spacing_xs",
+          "on_click": "$view_profile_destination",
+          "padding_bottom": "@spacing_xxs",
+          "padding_top": "@spacing_xxs",
+          "text": "$view_profile_text",
+          "text_color": "@interaction_primary",
+          "text_style": "@font_highlight",
+          "type": "text",
+          "width": "wrap_content",
+          "accessibility_label": "$view_profile_text"
+        },
+        {
+          "cells": "$cells",
+          "clip_to_bounds": "false",
+          "height": "wrap_content",
+          "item_spacing": "$item_spacing",
+          "margin_top": "@spacing_sm",
+          "type": "vertical_grid",
+          "width": "match_parent"
+        }
+      ],
+      "clip_to_bounds": "false",
+      "hash": "f5e50cb3d31ddf40f58667b32314eea67d05c745276c2135b23a2791e7b59b0c",
+      "height": "wrap_content",
+      "id": "component-account-profile-vertical-grid",
+      "padding_bottom": "@spacing_sm",
+      "padding_leading": "@spacing_sm",
+      "padding_top": "@spacing_lg",
+      "padding_trailing": "@spacing_sm",
+      "type": "column",
+      "version": "1.1",
+      "width": "match_parent"
+    },
+    {
+      "accessibility_label": "$accessibility_label",
+      "accessibility_tag": "$id",
+      "background_colors": [
+        "#ffffffff"
+      ],
+      "children": [
+        {
+          "height": "wrap_content",
+          "horizontal_alignment": "center",
+          "line_break_mode": "truncating_tail",
+          "max_lines": "1",
+          "text": "$title",
+          "text_alignment": "center",
+          "text_color": "@neutral_secondary",
+          "text_style": "@font_body",
+          "type": "text",
+          "vertical_alignment": "center",
+          "width": "match_parent"
+        }
+      ],
+      "hash": "0cf41595f0a1ebec3928694aad99cd3c9145938d157ccb6677a172d5918b0938",
+      "height": "48.0",
+      "id": "component-account-version-number",
+      "padding_leading": "@spacing_sm",
+      "padding_trailing": "@spacing_sm",
+      "type": "stack",
+      "version": "1.1",
+      "width": "match_parent"
+    },
+    {
+      "accessibility_label": "$text",
+      "accessibility_tag": "$id",
+      "background_colors": ["$background_color"],
+      "children": [{
+        "background_colors": ["$background_color"],
+        "children": [{
+          "clip_to_bounds": "true",
+          "content_mode": "aspect_fit",
+          "height": "24.0",
+          "image": "$icon",
+          "margin_bottom": "4.0",
+          "margin_leading": "4.0",
+          "margin_top": "4.0",
+          "margin_trailing": "4.0",
+          "type": "image",
+          "vertical_alignment": "center",
+          "width": "24.0"
+        }, {
+          "height": "wrap_content",
+          "line_break_mode": "truncating_tail",
+          "margin_leading": "@spacing_sm",
+          "max_lines": "1",
+          "text": "$text",
+          "text_color": "@neutral_primary",
+          "text_style": "@font_body",
+          "type": "text",
+          "vertical_alignment": "center",
+          "width": "wrap_content"
+        }],
+        "height": "match_parent",
+        "padding_bottom": "@spacing_sm",
+        "padding_top": "@spacing_sm",
+        "type": "row",
+        "width": "wrap_content"
+      }, {
+        "background_colors": ["$background_color"],
+        "children": [{
+          "margin_leading": "@spacing_sm",
+          "tag_type": "$small_tag_type",
+          "text": "$small_tag_text",
+          "type": "small_tag",
+          "vertical_alignment": "center"
+        }, {
+          "clip_to_bounds": "true",
+          "content_mode": "aspect_fit",
+          "height": "24.0",
+          "horizontal_alignment": "trailing",
+          "image": "@ic_arrow_forward_sm",
+          "margin_bottom": "4.0",
+          "margin_leading": "4.0",
+          "margin_top": "4.0",
+          "margin_trailing": "4.0",
+          "tint_color": "@neutral_secondary",
+          "type": "image",
+          "vertical_alignment": "center",
+          "width": "24.0"
+        }],
+        "height": "match_parent",
+        "horizontal_alignment": "trailing",
+        "padding_bottom": "@spacing_sm",
+        "padding_top": "@spacing_sm",
+        "type": "row",
+        "width": "wrap_content"
+      }, {
+        "background_colors": ["@neutral_divider"],
+        "height": "1.0",
+        "horizontal_alignment": "center",
+        "is_visible": "$is_not_last_item",
+        "type": "plain",
+        "vertical_alignment": "bottom",
+        "width": "match_parent"
+      }],
+      "hash": "da439bac12887d6839d29a6d5bbcb6e835038c13bf70602256e880da7dc4b5f3",
+      "height": "match_parent",
+      "id": "item-account-content",
+      "on_click": "$destination",
+      "type": "stack",
+      "version": "1.1",
+      "width": "match_parent"
+    },
+    {
+      "accessibility_label": "$label",
+      "accessibility_tag": "$id",
+      "background_colors": [
+        "#ffffffff"
+      ],
+      "background_radius": "@spacing_xs",
+      "background_radius_bottom_left": "@spacing_xs",
+      "background_radius_bottom_right": "@spacing_xs",
+      "background_radius_top_left": "@spacing_xs",
+      "background_radius_top_right": "@spacing_xs",
+      "border_color": "@neutral_border",
+      "border_width": "1.0",
+      "children": [
+        {
+          "children": [
+            {
+              "content_mode": "aspect_fit",
+              "height": "32.0",
+              "image": "$image",
+              "type": "image",
+              "vertical_alignment": "center",
+              "width": "32.0"
+            },
+            {
+              "height": "wrap_content",
+              "line_break_mode": "truncating_tail",
+              "margin_leading": "@spacing_sm",
+              "max_lines": "1",
+              "text": "$label",
+              "text_color": "@neutral_primary",
+              "text_style": "@font_body",
+              "type": "text",
+              "vertical_alignment": "center",
+              "width": "wrap_content"
+            }
+          ],
+          "height": "match_parent",
+          "type": "row",
+          "width": "wrap_content"
+        },
+        {
+          "children": [
+            {
+              "height": "wrap_content",
+              "margin_leading": "@spacing_sm",
+              "max_lines": "1",
+              "text": "$balance",
+              "text_color": "@neutral_primary",
+              "text_style": "@font_highlight",
+              "type": "text",
+              "vertical_alignment": "center",
+              "width": "wrap_content"
+            },
+            {
+              "content_mode": "aspect_fit",
+              "height": "24.0",
+              "image": "$icon_arrow",
+              "margin_leading": "@spacing_xxs",
+              "tint_color": "@neutral_secondary",
+              "type": "image",
+              "vertical_alignment": "center",
+              "width": "24.0"
+            }
+          ],
+          "height": "match_parent",
+          "horizontal_alignment": "trailing",
+          "type": "row",
+          "width": "wrap_content"
+        }
+      ],
+      "clip_to_bounds": "false",
+      "hash": "f53588926ebaebf87f0b005bb52040fcc303abab3ad0dd2aa152f3a460df49fa",
+      "height": "match_parent",
+      "id": "item-account-profile-wallet",
+      "on_click": "$destination",
+      "padding_bottom": "12.0",
+      "padding_leading": "12.0",
+      "padding_top": "12.0",
+      "padding_trailing": "12.0",
+      "type": "stack",
+      "version": "1.1",
+      "width": "match_parent"
+    },{
+      "accessibility_tag": "$id",
+      "background_colors": ["@neutral_border"],
+      "children": [{
+        "height": "wrap_content",
+        "horizontal_alignment": "leading",
+        "line_break_mode": "truncating_tail",
+        "margin_bottom": "16.0",
+        "max_lines": "2",
+        "text": "$title",
+        "text_color": "@neutral_primary",
+        "text_style": "@font_title_lg",
+        "type": "text",
+        "width": "wrap_content",
+        "accessibility_label": "$title"
+      }, {
+        "background_colors": ["@interaction_primary"],
+        "background_radius": "@corner_radius_xs",
+        "background_radius_bottom_left": "@corner_radius_xs",
+        "background_radius_bottom_right": "@corner_radius_xs",
+        "background_radius_top_left": "@corner_radius_xs",
+        "background_radius_top_right": "@corner_radius_xs",
+        "children": [{
+          "compression_resistance_priority": "100",
+          "height": "match_parent",
+          "horizontal_alignment": "center",
+          "is_visible": "$is_cta_visible",
+          "line_break_mode": "truncating_tail",
+          "max_lines": "1",
+          "text": "$cta",
+          "text_alignment": "trailing_center",
+          "text_color": "#ffffffff",
+          "text_style": "@font_highlight",
+          "type": "text",
+          "vertical_alignment": "center",
+          "width": "wrap_content",
+          "accessibility_label": "$cta"
+        }],
+        "height": "48.0",
+        "horizontal_alignment": "center",
+        "is_visible": "true",
+        "on_click": "$destination",
+        "padding_bottom": "@spacing_xs",
+        "padding_leading": "@spacing_xs",
+        "padding_top": "@spacing_xs",
+        "padding_trailing": "@spacing_xs",
+        "type": "column",
+        "vertical_alignment": "center",
+        "width": "match_parent"
+      }],
+      "hash": "6085754abffdd40c74a29f3384cf0013485175370d188c3d8c59d201c067fcaf",
+      "height": "wrap_content",
+      "id": "item-account-signup",
+      "padding_bottom": "16.0",
+      "padding_leading": "16.0",
+      "padding_top": "32.0",
+      "padding_trailing": "16.0",
+      "type": "column",
+      "version": "1.1",
+      "width": "match_parent"
+    },{
+      "accessibility_label": "$label",
+      "accessibility_tag": "$id",
+      "background_colors": ["#ffffffff"],
+      "background_radius": "@spacing_xs",
+      "background_radius_bottom_left": "@spacing_xs",
+      "background_radius_bottom_right": "@spacing_xs",
+      "background_radius_top_left": "@spacing_xs",
+      "background_radius_top_right": "@spacing_xs",
+      "border_color": "@neutral_border",
+      "border_width": "1.0",
+      "children": [{
+        "children": [{
+          "content_mode": "aspect_fit",
+          "height": "24.0",
+          "horizontal_alignment": "center",
+          "image": "$image",
+          "type": "image",
+          "width": "24.0"
+        }, {
+          "height": "wrap_content",
+          "horizontal_alignment": "center",
+          "line_break_mode": "truncating_tail",
+          "margin_top": "@spacing_xs",
+          "max_lines": "1",
+          "text": "$label",
+          "text_color": "@neutral_primary",
+          "text_style": "@font_body",
+          "type": "text",
+          "width": "wrap_content"
+        }],
+        "height": "wrap_content",
+        "horizontal_alignment": "center",
+        "type": "column",
+        "vertical_alignment": "center",
+        "width": "match_parent"
+      }],
+      "clip_to_bounds": "false",
+      "hash": "e452d0f16f58cee8daf9900eb98ef0abc9ca62fab715f7f6cda02d88bdbbc60f",
+      "height": "match_parent",
+      "id": "item-account-profile-entry-point",
+      "on_click": "$destination",
+      "padding_bottom": "@spacing_sm",
+      "padding_leading": "@spacing_xs",
+      "padding_top": "@spacing_sm",
+      "padding_trailing": "@spacing_xs",
+      "type": "stack",
+      "version": "1.1",
+      "width": "match_parent"
+    },
+    {
+      "accessibility_tag": "$id",
+      "background_colors": ["#ffffffff"],
+      "children": [{
+        "background_radius": "@corner_radius_xs",
+        "background_radius_bottom_left": "@corner_radius_xs",
+        "background_radius_bottom_right": "@corner_radius_xs",
+        "background_radius_top_left": "@corner_radius_xs",
+        "background_radius_top_right": "@corner_radius_xs",
+        "border_color": "@interaction_primary",
+        "border_width": "1.0",
+        "children": [{
+          "compression_resistance_priority": "100",
+          "height": "match_parent",
+          "horizontal_alignment": "center",
+          "is_visible": "$is_cta_visible",
+          "line_break_mode": "truncating_tail",
+          "max_lines": "1",
+          "text": "$cta",
+          "text_alignment": "trailing_center",
+          "text_color": "@interaction_primary",
+          "text_style": "@font_highlight",
+          "type": "text",
+          "vertical_alignment": "center",
+          "width": "wrap_content",
+          "accessibility_label": "$cta"
+        }],
+        "height": "40.0",
+        "horizontal_alignment": "center",
+        "is_visible": "true",
+        "margin_leading": "@spacing_sm",
+        "on_click": "$destination",
+        "padding_bottom": "@spacing_xs",
+        "padding_leading": "@spacing_xs",
+        "padding_top": "@spacing_xs",
+        "padding_trailing": "@spacing_xs",
+        "type": "column",
+        "vertical_alignment": "center",
+        "width": "match_parent"
+      }],
+      "hash": "81d680cef856bb4fc80d5470674fcbacc95d3a69dfb503ffa32060d6b55ffe91",
+      "height": "wrap_content",
+      "id": "item-account-logout",
+      "type": "column",
+      "version": "1.1",
+      "width": "match_parent"
+    },
+    {
+      "accessibility_label": "$accessibility_label",
+      "accessibility_tag": "$id",
+      "background_colors": ["#ffffffff"],
+      "children": [{
+        "height": "wrap_content",
+        "horizontal_alignment": "center",
+        "line_break_mode": "truncating_tail",
+        "max_lines": "1",
+        "text": "$title",
+        "text_alignment": "center",
+        "text_color": "@neutral_secondary",
+        "text_style": "@font_body",
+        "type": "text",
+        "vertical_alignment": "center",
+        "width": "match_parent"
+      }],
+      "hash": "b09cbe33aafbed52873375218c605f96d25cc5bd499fd940698daaa98f66948d",
+      "height": "48.0",
+      "id": "item-account-version-number",
+      "padding_leading": "@spacing_sm",
+      "padding_trailing": "@spacing_sm",
+      "type": "stack",
+      "version": "1.1",
+      "width": "match_parent"
+    }
+  ]
+}

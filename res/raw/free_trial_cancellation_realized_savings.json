@@ -1,0 +1,174 @@
+{
+  "data" : {
+    "freeTrialCancellationLayoutSchema" : {
+      "data" : {
+        "__typename" : "RealisedSavingLayoutData",
+        "pageId" : "",
+        "savings" : {
+          "savingsByCategory" : [
+            {
+              "categoryType" : "RESTAURANT",
+              "savingAmount" : 5.0
+            },
+            {
+              "categoryType" : "PICKUP",
+              "savingAmount" : 3.0
+            },
+            {
+              "categoryType" : "FREE_DELIVERY",
+              "savingAmount" : 2.0
+            }
+          ]
+        }
+      },
+      "layout" : {
+        "__typename" : "FreeTrialCancellationLayout",
+        "components" : [
+          {
+            "__typename" : "SubscriptionHeadlineComponent",
+            "id" : "realized-saving-headline",
+            "media" : {
+              "__typename" : "SubscriptionAnimatedImage",
+              "imageId" : "JAR"
+            },
+            "title" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_SUBS_SAVINGS_UNSUB_SUMMARY_SAVINGS_HEADER_LEADING"
+            },
+            "subtitle" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_SUBS_SAVINGS_UNSUB_SUMMARY_SAVINGS_HEADER_TRAILING"
+            },
+            "highlight" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_SUBS_UNSUB_SUMMARY_SAVINGS_VALUE",
+              "placeholders" : [
+                {
+                  "__typename" : "TranslationPlaceholder",
+                  "token" : "$value$",
+                  "value" : "S$ 10.00"
+                }
+              ]
+            }
+          },
+          {
+            "__typename" : "SubscriptionListComponent",
+            "id" : "free-trial-cancellation-list",
+            "items" : [
+              {
+                "__typename" : "SubscriptionListItemComponent",
+                "id" : "free-trial-cancellation-list-item",
+                "image" : {
+                  "__typename" : "Image",
+                  "url" : "https://images.dhmedia.io/image/foodpanda/pandapro/fp/benefit-icons/food.png"
+                },
+                "title" : {
+                  "__typename" : "TranslationsKey",
+                  "translationKey" : "NEXTGEN_SUBS_UNSUB_SUMMARY_SAVINGS_VALUE",
+                  "placeholders" : [
+                    {
+                      "__typename" : "TranslationPlaceholder",
+                      "token" : "$value$",
+                      "value" : "S$ 5.00"
+                    }
+                  ]
+                },
+                "subtitle" : {
+                  "__typename" : "TranslationsKey",
+                  "translationKey" : "NEXTGEN_SUBS_SAVINGS_UNSUB_SUMMARY_RESTAURANT_BENEFIT_TITLE_PLURAL",
+                  "placeholders" : [
+                    {
+                      "__typename" : "TranslationPlaceholder",
+                      "token" : "$value$",
+                      "value" : "5"
+                    }
+                  ]
+                }
+              },
+              {
+                "__typename" : "SubscriptionListItemComponent",
+                "id" : "free-trial-cancellation-list-item",
+                "image" : {
+                  "__typename" : "Image",
+                  "url" : "https://images.dhmedia.io/image/foodpanda/pandapro/fp/benefit-icons/pickup.png"
+                },
+                "title" : {
+                  "__typename" : "TranslationsKey",
+                  "translationKey" : "NEXTGEN_SUBS_UNSUB_SUMMARY_SAVINGS_VALUE",
+                  "placeholders" : [
+                    {
+                      "__typename" : "TranslationPlaceholder",
+                      "token" : "$value$",
+                      "value" : "S$ 3.00"
+                    }
+                  ]
+                },
+                "subtitle" : {
+                  "__typename" : "TranslationsKey",
+                  "translationKey" : "NEXTGEN_SUBS_SAVINGS_UNSUB_SUMMARY_PICKUP_BENEFIT_TITLE_PLURAL",
+                  "placeholders" : [
+                    {
+                      "__typename" : "TranslationPlaceholder",
+                      "token" : "$value$",
+                      "value" : "3"
+                    }
+                  ]
+                }
+              },
+              {
+                "__typename" : "SubscriptionListItemComponent",
+                "id" : "free-trial-cancellation-list-item",
+                "image" : {
+                  "__typename" : "Image",
+                  "url" : "https://images.dhmedia.io/image/foodpanda/pandapro/fp/benefit-icons/delivery.png"
+                },
+                "title" : {
+                  "__typename" : "TranslationsKey",
+                  "translationKey" : "NEXTGEN_SUBS_UNSUB_SUMMARY_SAVINGS_VALUE",
+                  "placeholders" : [
+                    {
+                      "__typename" : "TranslationPlaceholder",
+                      "token" : "$value$",
+                      "value" : "S$ 2.00"
+                    }
+                  ]
+                },
+                "subtitle" : {
+                  "__typename" : "TranslationsKey",
+                  "translationKey" : "NEXTGEN_SUBS_SAVINGS_UNSUB_SUMMARY_DELIVERY_BENEFIT_TITLE_PLURAL",
+                  "placeholders" : [
+                    {
+                      "__typename" : "TranslationPlaceholder",
+                      "token" : "$value$",
+                      "value" : "2"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "footer" : [
+          {
+            "__typename" : "SubscriptionButtonComponent",
+            "id" : "",
+            "content" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_SUBS_KEEP_MY_FREE_TRIAL"
+            },
+            "variation" : "PRIMARY"
+          },
+          {
+            "__typename" : "SubscriptionButtonComponent",
+            "id" : "",
+            "content" : {
+              "__typename" : "TranslationsKey",
+              "translationKey" : "NEXTGEN_ACNT_SUBSCRIPTION_CANCEL_CONFIRM"
+            },
+            "variation" : "SECONDARY"
+          }
+        ]
+      }
+    }
+  }
+}
